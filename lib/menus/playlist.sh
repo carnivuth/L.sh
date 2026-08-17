@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 source "$SCRIPTS_LIB_FOLDER/control_mpv.sh"
 source "$SCRIPTS_LIB_FOLDER/subsonic_client.sh"
 

@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 
 declare -A CORES
 CORES[3ds]="$HOME/.config/retroarch/cores/citra_libretro.so"

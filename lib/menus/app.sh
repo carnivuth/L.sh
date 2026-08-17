@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 
 list_app(){
   find $HOME/.local/share/applications/ /usr/share/applications/ -name '*.desktop'   -exec basename {} .desktop \; | sort -u |  sed 's/^/app:/g'

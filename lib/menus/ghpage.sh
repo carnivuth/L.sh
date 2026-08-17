@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 source "$SCRIPTS_LIB_FOLDER/launch_webapp.sh"
 
 list_ghpage(){

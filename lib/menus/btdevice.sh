@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 
 function list_btdevice(){
   systemctl is-active --quiet bluetooth && bluetoothctl devices |  awk -F' ' '{$1=""; $2=""; print $0}' | sed 's/^\s*//g' | sed 's/^/btdevice:/g'

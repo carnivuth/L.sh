@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 
 list_vault(){
   jq -r '.vaults[].path' "$HOME/.config/obsidian/obsidian.json" | sed 's/^/vault:/g'

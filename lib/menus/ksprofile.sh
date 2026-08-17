@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 list_ksprofile(){
   grep profile ~/.config/kanshi/config | awk -F' ' '{print $2}' | sed 's/^/ksprofile:/'
 }

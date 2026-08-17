@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 
 list_wallpaper(){
   find $THEMESWITCHER_FOLDERS -name '*.png' -or -name '*.jpg' -or -name '*.jpeg' | sed 's/^/wallpaper:/g'

@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 
 # check if this is an hyprland session, exit otherwise
 if [[ "$XDG_CURRENT_DESKTOP" != 'Hyprland' ]]; then echo 'not in hyprland session'; exit 1; fi

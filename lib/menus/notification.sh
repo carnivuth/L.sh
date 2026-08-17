@@ -1,5 +1,5 @@
 #!/bin/bash
-source "$HOME/.config/scripts/settings.sh"
+source "$HOME/.config/L.sh/settings.sh"
 
 list_notification(){
   dunstctl history | jq -r '.data.[][].summary.data' | sed 's/^/notification:/g'
