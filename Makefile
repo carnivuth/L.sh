@@ -28,6 +28,6 @@ $(HOME)/.config/L.sh/settings.sh:
 	chmod +x "$@"
 
 deps:
-	pacman -S parallel findutils stow bemenu-wayland bemenu fzf
+	pacman -S parallel findutils stow bemenu-wayland bemenu fzf curl jq mpv awk grep sed tr
 
 install: $(HOME)/.local/lib $(HOME)/.local/bin $(HOME)/.config $(HOME)/.bashrc $(HOME)/.config/L.sh/settings.sh .git/hooks/post-merge
