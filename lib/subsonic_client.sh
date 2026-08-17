@@ -44,7 +44,7 @@ function get_tracks(){
 }
 
 function get_genres(){
-  curl -s "$QUERY_LIST_GENRES"  | jq -r '."subsonic-response".genres.genre[].value'
+  curl -s "$QUERY_LIST_GENRES"
 }
 function get_artists(){
   curl -s "$QUERY_LIST_ARTISTS"
@@ -66,7 +66,7 @@ function get_tracks_from_album(){
 function get_tracks_from_genre(){
   genre="$(echo $1 | tr ' ' '+')"
   #genre="$1"
-  curl -s "$QUERY_TRACKS_FROM_GENRE$genre" | jq -r '."subsonic-response".songsByGenre.song[].id'
+  curl -s "$QUERY_TRACKS_FROM_GENRE$genre"
 }
 
 function get_albums_from_artist(){
