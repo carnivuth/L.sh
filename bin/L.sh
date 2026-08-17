@@ -4,7 +4,6 @@
 # list_X that need to list the content for the menu display in the form X:<CONTENT>
 # run_X function that will be run after the selected element is detected, the element is passed in the form <CONTENT>
 
-set -x
 source $HOME/.config/L.sh/settings.sh
 standard_help_message(){
   echo "standard parameters for all menus"
