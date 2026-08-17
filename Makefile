@@ -20,8 +20,8 @@ $(HOME)/.bashrc:
 	touch $@
 	grep -qxF 'source $$HOME/.config/L.sh/settings.sh' $@ || echo 'source $$HOME/.config/L.sh/settings.sh' >> $@
 
-$(HOME)/.config/L.sh/settings.sh:
-	echo "source $$HOME/.config/L.sh/settings.sh.sample" > $@
+$(HOME)/.config/L.sh/settings.sh: etc/L.sh/settings.sh.sample
+	grep -qxF 'source $$HOME/.config/L.sh/settings.sh.sample' $@ || sed -i '3i source $$HOME/.config/L.sh/settings.sh.sample' '$@'
 
 .git/hooks/post-merge:
 	echo -e '#!/bin/bash\nmake install' > $@
