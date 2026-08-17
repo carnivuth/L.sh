@@ -1,6 +1,6 @@
 #!/bin/bash
 source "$HOME/.config/L.sh/settings.sh"
-source "$SCRIPTS_LIB_FOLDER/launch_webapp.sh"
+source "$L_SH_LIB_DIR/launch_webapp.sh"
 
 list_ghpage(){
   gh repo list --json homepageUrl | jq '[.[].homepageUrl | select(length > 0)][]' -r | sed 's/^/ghpage:/g'
