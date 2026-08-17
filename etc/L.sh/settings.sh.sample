@@ -1,12 +1,17 @@
 #!/bin/bash
-PROMPT="${PROMPT:-L.sh:>}"
 L_SH_LIB_DIR="$HOME/.local/lib"
+PROMPT="${PROMPT:-L.sh:>}"
 MENU_DIR="${MENU_DIR:-$HOME/.local/lib/menus}"
 # MENU_BACKEND='wofi -d --show dmenu -p'
 # MENU_BACKEND='fuzzel  -d -p'
 # MENU_BACKEND='rofi -dmenu -p'
 # MENU_BACKEND='bemenu -p'
-MPV_SOCKET=${MPV_SOCKET:-/tmp/mpvd}
 MENU_BACKEND="${MENU_BACKEND:-fzf --prompt}"
+
+# subsonic related configurations
 SUBSONIC_CLIENT_VERSION=v1.16.1
 SUBSONIC_CLIENT_NAME="L.sh"
+MPV_SOCKET=${MPV_SOCKET:-/tmp/mpvd}
+
+# base url for quicksearch applet
+BASE_QUICKSEARCH_URL='https://duckduckgo.com/?q='
