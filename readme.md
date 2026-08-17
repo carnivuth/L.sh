@@ -95,6 +95,16 @@ To use github menus correctly you must login to `github-cli`
 gh auth login
 ```
 
+#### Configure subsonic menus
+
+Export this variable in the configuration file:
+
+```bash
+SUBSONIC_USERNAME=your username
+SUBSONIC_PASSWORD= your password
+SUBSONIC_API_ENDPOINT="your server"/rest
+```
+
 #### Adding sites to the `site` type
 
 The `site` type load the sytes to display from a file in the filesystem at the following paths
