@@ -1,6 +1,6 @@
 #!/bin/bash
 source "$HOME/.config/L.sh/settings.sh"
-source "$SCRIPTS_LIB_FOLDER/notify.sh"
+source "$L_SH_LIB_DIR/notify.sh"
 
 APP_NAME="network"
 APP_ICON="/usr/share/icons/Papirus/16x16/apps/gnome-networktool.svg"
