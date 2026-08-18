@@ -5,11 +5,6 @@
 # run_X function that will be run after the selected element is detected, the element is passed in the form <CONTENT>
 
 source $HOME/.config/L.sh/settings.sh
-standard_help_message(){
-  echo "standard parameters for all menus"
-  echo "-b menu backend: run under specific menu backend"
-  echo "-h: print this message"
-}
 
 # get filters
 menus=''
