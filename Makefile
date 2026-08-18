@@ -21,6 +21,7 @@ $(HOME)/.bashrc:
 	grep -qxF 'source $$HOME/.config/L.sh/settings.sh' $@ || echo 'source $$HOME/.config/L.sh/settings.sh' >> $@
 
 $(HOME)/.config/L.sh/settings.sh: etc/L.sh/settings.sh.sample
+	touch '$@'
 	grep -qxF 'source $$HOME/.config/L.sh/settings.sh.sample' $@ || sed -i '3i source $$HOME/.config/L.sh/settings.sh.sample' '$@'
 
 .git/hooks/post-merge:
@@ -28,6 +29,6 @@ $(HOME)/.config/L.sh/settings.sh: etc/L.sh/settings.sh.sample
 	chmod +x "$@"
 
 deps:
-	pacman -S parallel findutils stow bemenu-wayland bemenu fzf curl jq mpv awk grep sed tr
+	pacman -S parallel findutils stow bemenu-wayland bemenu fzf curl jq mpv awk grep sed
 
 install: $(HOME)/.local/lib $(HOME)/.local/bin $(HOME)/.config $(HOME)/.bashrc $(HOME)/.config/L.sh/settings.sh .git/hooks/post-merge
