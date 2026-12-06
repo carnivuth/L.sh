@@ -15,3 +15,5 @@ MPV_SOCKET=${MPV_SOCKET:-/tmp/mpvd}
 
 # base url for quicksearch applet
 BASE_QUICKSEARCH_URL='https://duckduckgo.com/?q='
+alias si='L.sh ipackage'
+alias sr='L.sh rpackage'

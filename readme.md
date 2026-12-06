@@ -86,6 +86,8 @@ The repository contains a set of already implemented type:
 - `album` play albums from subsonic server
 - `genre` play specific genre tracks from subsonic server
 - `playlist` play playlist from subsonic server
+- `ipackage` install package with pacman
+- `rpackage` remove packages with pacman
 
 #### Github menus configuration
 
