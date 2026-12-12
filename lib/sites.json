@@ -40,6 +40,8 @@
   { "site": "linkedin","link": "https://www.linkedin.com"},
   { "site": "master-duel-meta","link": "https://www.masterduelmeta.com"},
   { "site": "grafana-cloud","link": "https://carnivuth.grafana.net"},
+  { "site": "duplicati","link": "https://duplicati.carnivuth.org"},
+  { "site": "gitea","link": "https://gitea.carnivuth.org"},
   { "site": "prometheus","link": "https://prometheus.carnivuth.org"},
   { "site": "actual","link": "https://actual.carnivuth.org"},
   { "site": "krawl","link": "https://krawl.carnivuth.org"},
