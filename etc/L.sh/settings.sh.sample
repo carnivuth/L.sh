@@ -6,7 +6,7 @@ MENU_DIR="${MENU_DIR:-$HOME/.local/lib/menus}"
 # MENU_BACKEND='fuzzel  -d -p'
 # MENU_BACKEND='rofi -dmenu -p'
 # MENU_BACKEND='bemenu -p'
-MENU_BACKEND="fzf --prompt"
+MENU_BACKEND="${MENU_BACKEND:-"fzf --prompt"}"
 
 # subsonic related configurations
 SUBSONIC_CLIENT_VERSION=v1.16.1
