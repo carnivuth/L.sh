@@ -10,6 +10,6 @@ run_note(){
 
   permalink=$(echo $1 | awk -F '|' '{print $2}');
 
-  launch_webapp "$permalink"
+  gio open "$permalink"
 
 }
