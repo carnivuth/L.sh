@@ -4,7 +4,7 @@ source "$HOME/.config/L.sh/settings.sh"
 SALT="$(tr -dc A-Za-z0-9 </dev/urandom | head -c 10 | tr -d '[:blank:]' ; echo)"
 T_PARAMETER="$(echo -n "${SUBSONIC_PASSWORD}${SALT}" | md5sum | tr -d '[:blank:]|-' )"
 
-COMMON_PARAMETERS="?v=$SUBSONIC_CLIENT_VERSION&c=$SUBSONIC_CLIENT_NAME&f=json&s=$SALT&t=$T_PARAMETER&u=$SUBSONIC_USERNAME"
+COMMON_PARAMETERS="?v=$SUBSONIC_CLIENT_VERSION&c=$SUBSONIC_CLIENT_NAME&f=json&apiKey=$SUBSONIC_PASSWORD"
 
 # get tracks from playlist
 QUERY_TRACKS_FROM_PLAYLIST="https://$SUBSONIC_API_ENDPOINT/getPlaylist$COMMON_PARAMETERS&id="
