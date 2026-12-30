@@ -26,6 +26,8 @@ QUERY_LIST_PLAYLISTS="https://$SUBSONIC_API_ENDPOINT/getPlaylists$COMMON_PARAMET
 QUERY_LIST_TRACKS="https://$SUBSONIC_API_ENDPOINT/getRandomSongs$COMMON_PARAMETERS&size=500"
 # get lyrics
 QUERY_LYRICS_FROM_TRACK="https://$SUBSONIC_API_ENDPOINT/getLyrics$COMMON_PARAMETERS"
+# get starred
+QUERY_LIST_STARRED="https://$SUBSONIC_API_ENDPOINT/getStarred2$COMMON_PARAMETERS"
 # stream track
 QUERY_STREAM_TRACK="https://$SUBSONIC_API_ENDPOINT/stream$COMMON_PARAMETERS&id="
 
@@ -84,6 +86,9 @@ function get_lyrics_from_tracklist(){
   title="$( urlencode "$2" )"
   curl -s "$QUERY_LYRICS_FROM_TRACK&artist=$artist&title=$title"
 }
+function get_starred(){
+  curl -s "$QUERY_LIST_STARRED"
+}
 
 function get_tracks_from_artist(){
   artist="$1"
@@ -91,6 +96,21 @@ function get_tracks_from_artist(){
     get_tracks_from_album "$id"
   done
 }
+
+function get_albums_by_score(){
+  get_albums | jq '[."subsonic-response".albumList.album[] | (select(.playCount != null and .created != null and .duration != null) | .score =  .playCount /.duration / ( now - ((.created | split(".")[0] + "Z") |  fromdate | strftime("%s") |tonumber)))] | sort_by(.score)'
+
+}
+
+
+function get_hifi_albums_by_score(){
+  get_albums_by_score  | jq '.[].id' -r | while read id; do get_tracks_from_album "$id" | jq '."subsonic-response".album | select(.song[0].bitRate > 1000)' ; done
+}
+
+function get_lofi_albums_by_score(){
+  get_albums_by_score  | jq '.[].id' -r | while read id; do get_tracks_from_album "$id" | jq '."subsonic-response".album | select(.song[0].bitRate < 1000)' ; done
+}
+
 
 function stream_track(){
 track="$1"
